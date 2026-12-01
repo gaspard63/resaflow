@@ -1,10 +1,10 @@
 # Dépendances d'exécution (API + worker) — versions épinglées pour des builds reproductibles
-fastapi==0.163.0
-uvicorn[standard]==0.54.0
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
 pydantic-settings==2.16.3
 email-validator==2.4.0
-python-multipart==0.0.33
-sqlalchemy==2.1.8
+python-multipart==0.0.34
+sqlalchemy==2.1.9
 psycopg[binary]==3.3.9
 alembic==1.20.1
 pyjwt==2.15.1
@@ -14,7 +14,7 @@ azure-storage-blob==12.31.1
 azure-identity==1.27.0
 prometheus-client==0.26.0
 prometheus-fastapi-instrumentator==8.1.0
-reportlab==5.1.0
+reportlab==5.1.2
 pillow==13.0.0
 opentelemetry-sdk==1.45.2
 opentelemetry-exporter-otlp-proto-http==1.45.2
